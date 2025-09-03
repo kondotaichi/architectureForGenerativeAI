@@ -1,0 +1,14 @@
+edges:
+  - name: edge1
+    url: ${EDGE1_URL}
+    models: [tinyllama, mistral, llama3]
+  - name: edge2
+    url: ${EDGE2_URL}
+    models: [gpt-oss:20b, llama2:13b, llama3]
+clouds:
+  - name: cloudA
+    provider: openai
+    model_env: OPENAI_MODEL
+  - name: cloudB
+    provider: gemini
+    model_env: GEMINI_MODEL

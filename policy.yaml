@@ -1,0 +1,9 @@
+hysteresis: { up_ms: 1000, down_ms: 2000, min_hold_ms: 30000 }
+thresholds:
+  gpu_util: 0.80
+  temp_c: 80
+  queue_len: 3
+  net_ok: { rtt_ms: 60, jitter_ms: 10, loss_pct: 1.0 }
+length_breaks: { short: 256, long: 1024 }
+weights: { wL: 1.0, wC: 0.2, wQ: 0.8 }  # score = wL*lat + wC*cost - wQ*qual
+vram_safety_factor: 1.2
